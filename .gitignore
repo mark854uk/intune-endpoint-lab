@@ -1,0 +1,18 @@
+# Outputs and logs
+output/
+*.log
+*.csv
+*.html
+
+# Never commit exported policy/config that may carry identifiers
+export/
+*.json.raw
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# VM artefacts
+*.vhdx
+*.iso
